@@ -15,3 +15,7 @@ powershell -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\hermes\scripts\resto
 - `config.yaml`, `.env`, `auth.json`
 - `gateway-service/`, `cron/`
 - `Hermes_Gateway` scheduled task
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
